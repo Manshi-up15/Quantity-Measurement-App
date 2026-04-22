@@ -17,7 +17,6 @@ public class UC3 {
         }
     }
 
-    // Step 2: Generic Quantity class
     public static class Quantity {
         private final double value;
         private final LengthUnit unit;
